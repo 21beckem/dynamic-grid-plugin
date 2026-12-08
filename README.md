@@ -30,6 +30,8 @@ Only `uid` is required. Option names are case-insensitive.
 | `accent` | `2f5d8a` | Hex color, without `#` |
 | `autoplay` | `0` | Carousel only: seconds between slides, 0 = off |
 
+Use **Card styles → Card → Card height** in the builder to set a fixed overall height for every card. The height accepts px, rem, em, %, vw, and vh units.
+
 ## Behavior worth knowing
 
 - **Sizing:** Google Sites sets the embed's height. The layout fills the embed's width and reflows when it changes; a grid taller than the embed scrolls inside it.

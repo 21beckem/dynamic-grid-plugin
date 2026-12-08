@@ -36,6 +36,10 @@ function spacing(value = 0, unit = 'px') {
 
 export const STYLE_PROPERTIES = [
   {
+    key: 'height', label: 'Card height', category: 'Sizing', editor: 'dimension', css: 'height',
+    targets: ['card'], defaultValue: dimension(320), min: 1, max: 2000,
+  },
+  {
     key: 'backgroundColor', label: 'Background color', category: 'Color', editor: 'color', css: 'background-color',
     targets: ['card', 'image', 'body', 'title', 'description'], defaultValue: '#ffffff',
   },
